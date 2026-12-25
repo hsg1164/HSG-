@@ -253,11 +253,13 @@ function PlatformsHubCard({
           {/* Atmosphere */}
           <div
             aria-hidden
-            className="pointer-events-none absolute -end-24 -top-32 h-96 w-96 rounded-full bg-[#00E5A0]/[0.14] blur-[110px]"
+            className="pointer-events-none absolute -end-24 -top-32 h-[30rem] w-[30rem] rounded-full"
+            style={{ background: "radial-gradient(circle, rgba(0,229,160,0.14) 0%, rgba(0,229,160,0.04) 45%, transparent 70%)" }}
           />
           <div
             aria-hidden
-            className="pointer-events-none absolute -bottom-40 -start-24 h-96 w-96 rounded-full bg-[#0ea5e9]/[0.09] blur-[120px]"
+            className="pointer-events-none absolute -bottom-40 -start-24 h-[30rem] w-[30rem] rounded-full"
+            style={{ background: "radial-gradient(circle, rgba(14,165,233,0.09) 0%, rgba(14,165,233,0.025) 45%, transparent 70%)" }}
           />
           <div
             aria-hidden
@@ -369,11 +371,13 @@ function PlatformsHubCard({
           <div className="relative mt-8 overflow-hidden rounded-[1.75rem] border border-[#00E5A0]/20 bg-[linear-gradient(120deg,rgba(0,229,160,0.13),rgba(5,12,10,0.86)_38%,rgba(5,12,10,0.9)_62%,rgba(228,49,43,0.14))] p-5 shadow-[inset_0_1px_0_rgba(255,255,255,0.06)] md:mt-10 md:p-6">
             <div
               aria-hidden
-              className="pointer-events-none absolute -start-16 -top-20 h-56 w-56 rounded-full bg-[#00E5A0]/20 blur-[80px]"
+              className="pointer-events-none absolute -start-16 -top-20 h-72 w-72 rounded-full"
+              style={{ background: "radial-gradient(circle, rgba(0,229,160,0.20) 0%, rgba(0,229,160,0.05) 45%, transparent 70%)" }}
             />
             <div
               aria-hidden
-              className="pointer-events-none absolute -bottom-24 -end-12 h-56 w-56 rounded-full bg-[#E4312B]/20 blur-[85px]"
+              className="pointer-events-none absolute -bottom-24 -end-12 h-72 w-72 rounded-full"
+              style={{ background: "radial-gradient(circle, rgba(228,49,43,0.20) 0%, rgba(228,49,43,0.05) 45%, transparent 70%)" }}
             />
             <div
               aria-hidden
@@ -917,6 +921,8 @@ export default function Projects() {
       <img
         src="/assets/images/platforms/icg1.png"
         alt="iCG1 ARENA"
+        loading="lazy"
+        decoding="async"
         className="h-full w-full rounded-xl object-contain"
       />
     ),
@@ -946,6 +952,8 @@ export default function Projects() {
       <img
         src="/assets/images/arad-emblem.png"
         alt={t("proj_2_title")}
+        loading="lazy"
+        decoding="async"
         className="h-full w-full object-contain p-1"
       />
     ),
@@ -985,6 +993,8 @@ export default function Projects() {
           <img
             src="/assets/images/nooralislam_logo.webp"
             alt="Noor Al-Islam Logo"
+            loading="lazy"
+            decoding="async"
             className="h-full w-full rounded-full bg-white object-contain p-0.5"
           />
         ),
@@ -1082,11 +1092,13 @@ export default function Projects() {
     <section id="projects" className="relative overflow-hidden px-4 py-24 md:py-32">
       <div
         aria-hidden
-        className="pointer-events-none absolute end-[-12%] top-24 h-[32rem] w-[32rem] rounded-full bg-[#00E5A0]/[0.07] blur-[130px]"
+        className="pointer-events-none absolute end-[-12%] top-24 h-[40rem] w-[40rem] rounded-full"
+        style={{ background: "radial-gradient(circle, rgba(0,229,160,0.07) 0%, rgba(0,229,160,0.02) 42%, transparent 70%)" }}
       />
       <div
         aria-hidden
-        className="pointer-events-none absolute -start-40 bottom-1/4 h-[28rem] w-[28rem] rounded-full bg-[#0ea5e9]/[0.05] blur-[130px]"
+        className="pointer-events-none absolute -start-40 bottom-1/4 h-[36rem] w-[36rem] rounded-full"
+        style={{ background: "radial-gradient(circle, rgba(14,165,233,0.05) 0%, rgba(14,165,233,0.015) 42%, transparent 70%)" }}
       />
 
       <div className="relative mx-auto max-w-6xl">

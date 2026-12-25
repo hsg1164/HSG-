@@ -48,7 +48,8 @@ export default function Certificates() {
     <section id="certificates" className="relative overflow-hidden px-4 py-24 md:py-32">
       <div
         aria-hidden
-        className="pointer-events-none absolute -start-32 top-1/3 h-[26rem] w-[26rem] rounded-full bg-[#00E5A0]/[0.06] blur-[130px]"
+        className="pointer-events-none absolute -start-32 top-1/3 h-[34rem] w-[34rem] rounded-full"
+        style={{ background: "radial-gradient(circle, rgba(0,229,160,0.06) 0%, rgba(0,229,160,0.02) 42%, transparent 70%)" }}
       />
 
       <div className="relative mx-auto max-w-5xl">
@@ -72,7 +73,7 @@ export default function Certificates() {
                 <div className="relative flex items-start justify-between gap-4">
                   <div className="flex items-center gap-3">
                     <span className="flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-2xl border border-white/10 bg-white p-1.5 shadow-[0_10px_25px_-10px_rgba(0,0,0,0.8)]">
-                      <img src={cert.logo} alt={cert.issuer} className="h-full w-full object-contain" />
+                      <img src={cert.logo} alt={cert.issuer} loading="lazy" decoding="async" className="h-full w-full object-contain" />
                     </span>
                     <div>
                       <p className="font-sans text-sm font-bold text-white">{cert.issuer}</p>

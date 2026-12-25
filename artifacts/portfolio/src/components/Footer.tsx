@@ -118,7 +118,8 @@ export default function Footer() {
       <div className="relative mt-16 border-t border-white/[0.06] px-4 pb-8 pt-14">
         <div
           aria-hidden
-          className="pointer-events-none absolute start-1/2 top-0 h-64 w-[46rem] max-w-full -translate-x-1/2 rounded-full bg-[#00E5A0]/[0.05] blur-[110px] rtl:translate-x-1/2"
+          className="pointer-events-none absolute start-1/2 top-0 h-72 w-[54rem] max-w-full -translate-x-1/2 rounded-full rtl:translate-x-1/2"
+          style={{ background: "radial-gradient(ellipse, rgba(0,229,160,0.05) 0%, rgba(0,229,160,0.015) 45%, transparent 70%)" }}
         />
 
         <div className="relative mx-auto grid max-w-6xl gap-10 md:grid-cols-12">

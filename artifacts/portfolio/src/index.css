@@ -237,17 +237,11 @@
   }
   html {
     font-family: 'ThmanyahSans', sans-serif;
-    scroll-behavior: smooth;
     -webkit-tap-highlight-color: transparent;
   }
   body {
     @apply antialiased text-foreground;
     background-color: #040706;
-    background-image:
-      radial-gradient(60rem 40rem at 85% -10%, rgba(0, 229, 160, 0.10), transparent 60%),
-      radial-gradient(50rem 36rem at -10% 15%, rgba(0, 160, 255, 0.07), transparent 62%),
-      radial-gradient(70rem 50rem at 50% 110%, rgba(0, 229, 160, 0.06), transparent 65%);
-    background-attachment: fixed;
     font-family: 'ThmanyahSans', sans-serif;
     font-weight: 400;
     line-height: 1.7;
@@ -636,6 +630,7 @@ p {
 
 .animate-aurora {
   animation: aurora-drift 16s ease-in-out infinite;
+  will-change: transform;
 }
 
 @keyframes spin-slow {
@@ -644,6 +639,7 @@ p {
 
 .animate-spin-slow {
   animation: spin-slow 26s linear infinite;
+  will-change: transform;
 }
 
 @keyframes pulse-ring {

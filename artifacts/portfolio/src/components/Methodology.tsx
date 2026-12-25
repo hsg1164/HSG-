@@ -19,7 +19,8 @@ export default function Methodology() {
     <section className="relative overflow-hidden px-4 py-24 md:py-32">
       <div
         aria-hidden
-        className="pointer-events-none absolute -start-32 top-1/3 h-[28rem] w-[28rem] rounded-full bg-[#00E5A0]/[0.06] blur-[130px]"
+        className="pointer-events-none absolute -start-32 top-1/3 h-[36rem] w-[36rem] rounded-full"
+        style={{ background: "radial-gradient(circle, rgba(0,229,160,0.06) 0%, rgba(0,229,160,0.02) 42%, transparent 70%)" }}
       />
 
       <div className="relative mx-auto grid max-w-6xl gap-12 lg:grid-cols-12 lg:gap-14">

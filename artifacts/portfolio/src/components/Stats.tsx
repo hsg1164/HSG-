@@ -36,7 +36,8 @@ export default function Stats() {
     <section className="relative overflow-hidden px-4 py-16 md:py-24">
       <div
         aria-hidden
-        className="pointer-events-none absolute left-1/2 top-1/2 h-[26rem] w-[52rem] max-w-full -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#00E5A0]/[0.07] blur-[120px]"
+        className="pointer-events-none absolute left-1/2 top-1/2 h-[34rem] w-[62rem] max-w-full -translate-x-1/2 -translate-y-1/2 rounded-full"
+        style={{ background: "radial-gradient(ellipse, rgba(0,229,160,0.07) 0%, rgba(0,229,160,0.02) 45%, transparent 70%)" }}
       />
 
       <div className="relative mx-auto max-w-6xl">

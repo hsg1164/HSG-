@@ -114,7 +114,8 @@ export default function Contact() {
     <section id="contact" className="relative overflow-hidden px-4 py-24 md:py-32">
       <div
         aria-hidden
-        className="pointer-events-none absolute bottom-[-20%] start-1/2 h-[34rem] w-[52rem] max-w-full -translate-x-1/2 rounded-full bg-[#00E5A0]/[0.08] blur-[130px] rtl:translate-x-1/2"
+        className="pointer-events-none absolute bottom-[-20%] start-1/2 h-[40rem] w-[60rem] max-w-full -translate-x-1/2 rounded-full rtl:translate-x-1/2"
+        style={{ background: "radial-gradient(ellipse, rgba(0,229,160,0.08) 0%, rgba(0,229,160,0.025) 45%, transparent 70%)" }}
       />
 
       <div className="relative mx-auto max-w-6xl">

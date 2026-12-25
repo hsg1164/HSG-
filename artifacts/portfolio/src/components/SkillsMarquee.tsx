@@ -37,7 +37,7 @@ export default function SkillsMarquee() {
       <Marquee duration={54} reverse className="mask-fade-x relative mt-5">
         {row2.map((skill, i) => (
           <div key={i} className="flex shrink-0 items-center px-2">
-            <span className="glass flex items-center gap-2.5 rounded-full px-5 py-2 text-xs font-bold text-white/75 transition-colors duration-300 hover:border-[#00E5A0]/40 hover:text-white md:text-sm">
+            <span className="flex items-center gap-2.5 rounded-full border border-white/[0.08] bg-white/[0.04] px-5 py-2 text-xs font-bold text-white/75 transition-colors duration-300 hover:border-[#00E5A0]/40 hover:text-white md:text-sm">
               <span className="h-1.5 w-1.5 rounded-full bg-[#00E5A0] shadow-[0_0_10px_rgba(0,229,160,0.9)]" />
               {skill}
             </span>

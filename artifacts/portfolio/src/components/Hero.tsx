@@ -161,7 +161,11 @@ export default function Hero() {
           maskImage: "radial-gradient(ellipse at 50% 45%, black 10%, transparent 65%)",
         }}
       />
-      <div aria-hidden className="pointer-events-none absolute -top-32 end-[-8%] h-[28rem] w-[28rem] rounded-full bg-[#00E5A0]/[0.09] blur-[110px]" />
+      <div
+        aria-hidden
+        className="pointer-events-none absolute -top-32 end-[-8%] h-[34rem] w-[34rem] rounded-full"
+        style={{ background: "radial-gradient(circle, rgba(0,229,160,0.09) 0%, rgba(0,229,160,0.03) 42%, transparent 70%)" }}
+      />
 
       {/* Twinkling sparks */}
       <div aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden">

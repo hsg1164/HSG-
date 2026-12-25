@@ -52,7 +52,8 @@ export default function About() {
     <section id="about" className="relative overflow-hidden px-4 py-24 md:py-32">
       <div
         aria-hidden
-        className="pointer-events-none absolute -start-40 top-1/4 h-[26rem] w-[26rem] rounded-full bg-[#00E5A0]/[0.07] blur-[120px]"
+        className="pointer-events-none absolute -start-40 top-1/4 h-[34rem] w-[34rem] rounded-full"
+        style={{ background: "radial-gradient(circle, rgba(0,229,160,0.07) 0%, rgba(0,229,160,0.02) 42%, transparent 70%)" }}
       />
 
       <div className="relative mx-auto grid w-full max-w-6xl items-center gap-16 lg:grid-cols-12 lg:gap-12">

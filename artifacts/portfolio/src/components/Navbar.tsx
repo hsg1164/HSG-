@@ -13,21 +13,33 @@ export default function Navbar() {
   const { lang, toggleLanguage, t } = useLanguage();
 
   useEffect(() => {
-    const handleScroll = () => {
-      setScrolled(window.scrollY > 40);
-      const sections = [...SECTION_IDS].reverse();
-      for (const section of sections) {
+    let rafId = 0;
+    const updateScroll = () => {
+      rafId = 0;
+      const y = window.scrollY;
+      setScrolled(y > 40);
+      if (y < 200) {
+        setActive("");
+        return;
+      }
+      for (let i = SECTION_IDS.length - 1; i >= 0; i--) {
+        const section = SECTION_IDS[i];
         const el = document.getElementById(section);
-        if (el && window.scrollY >= el.offsetTop - 220) {
+        if (el && y >= el.offsetTop - 220) {
           setActive(section);
           break;
         }
       }
-      if (window.scrollY < 200) setActive("");
     };
-    handleScroll();
+    const handleScroll = () => {
+      if (!rafId) rafId = requestAnimationFrame(updateScroll);
+    };
+    updateScroll();
     window.addEventListener("scroll", handleScroll, { passive: true });
-    return () => window.removeEventListener("scroll", handleScroll);
+    return () => {
+      if (rafId) cancelAnimationFrame(rafId);
+      window.removeEventListener("scroll", handleScroll);
+    };
   }, []);
 
   useEffect(() => {

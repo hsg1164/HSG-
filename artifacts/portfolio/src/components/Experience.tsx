@@ -84,7 +84,8 @@ export default function Experience() {
     <section id="experience" className="relative overflow-hidden px-4 py-24 md:py-32">
       <div
         aria-hidden
-        className="pointer-events-none absolute -end-32 top-1/4 h-[26rem] w-[26rem] rounded-full bg-[#00E5A0]/[0.06] blur-[130px]"
+        className="pointer-events-none absolute -end-32 top-1/4 h-[34rem] w-[34rem] rounded-full"
+        style={{ background: "radial-gradient(circle, rgba(0,229,160,0.06) 0%, rgba(0,229,160,0.02) 42%, transparent 70%)" }}
       />
 
       <div className="relative mx-auto max-w-5xl">

@@ -53,7 +53,11 @@ export default function Services() {
   return (
     <section id="services" className="relative overflow-hidden px-4 py-24 md:py-32">
       <div aria-hidden className="bg-grid-mint mask-radial pointer-events-none absolute inset-0 opacity-40" />
-      <div aria-hidden className="pointer-events-none absolute end-[-10%] top-10 h-[24rem] w-[24rem] rounded-full bg-[#00E5A0]/[0.07] blur-[120px]" />
+      <div
+        aria-hidden
+        className="pointer-events-none absolute end-[-10%] top-10 h-[32rem] w-[32rem] rounded-full"
+        style={{ background: "radial-gradient(circle, rgba(0,229,160,0.07) 0%, rgba(0,229,160,0.02) 42%, transparent 70%)" }}
+      />
 
       <div className="relative mx-auto max-w-6xl">
         <SectionHeading

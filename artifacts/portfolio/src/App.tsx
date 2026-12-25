@@ -21,22 +21,24 @@ function App() {
     if (isAdmin) return;
 
     const lenis = new Lenis({
-      lerp: 0.04, // Very heavy/smooth inertia
+      lerp: 0.085,
       smoothWheel: true,
-      wheelMultiplier: 0.6, // Slower scrolling per wheel tick
+      wheelMultiplier: 0.85,
     });
 
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
     (window as any).lenis = lenis;
 
+    let rafId = 0;
     function raf(time: number) {
       lenis.raf(time);
-      requestAnimationFrame(raf);
+      rafId = requestAnimationFrame(raf);
     }
 
-    requestAnimationFrame(raf);
+    rafId = requestAnimationFrame(raf);
 
     return () => {
+      cancelAnimationFrame(rafId);
       lenis.destroy();
       // eslint-disable-next-line @typescript-eslint/no-explicit-any
       delete (window as any).lenis;
