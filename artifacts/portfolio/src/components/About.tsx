@@ -133,13 +133,31 @@ export default function About() {
             {/* Card frame */}
             <div className="glow-border rounded-[2.6rem] p-[1.5px] shadow-[0_40px_90px_-35px_rgba(0,0,0,0.95)]">
               <div className="rounded-[2.5rem] bg-[#070c0b] p-3">
-                <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] bg-black">
-                  <img
-                    src="/assets/images/headshot.webp"
-                    alt={t("hero_title").replace(".", "")}
-                    className="h-full w-full scale-[1.02] object-cover object-top transition-transform duration-[1.2s] ease-out hover:scale-110"
+                <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] bg-[#050b09]">
+                  {/* Subtle tech grid & emerald radial glow */}
+                  <div
+                    aria-hidden
+                    className="absolute inset-0 bg-[linear-gradient(to_right,rgba(255,255,255,0.03)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.03)_1px,transparent_1px)] bg-[size:28px_28px]"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#040807] via-[#040807]/25 to-transparent" />
+                  <div
+                    aria-hidden
+                    className="absolute inset-0 bg-[radial-gradient(circle_at_50%_42%,rgba(0,229,160,0.18),transparent_62%)]"
+                  />
+
+                  {/* Brand emblem centerpiece */}
+                  <div className="absolute inset-x-0 top-[14%] bottom-[28%] flex items-center justify-center">
+                    <div className="relative flex h-44 w-44 items-center justify-center">
+                      <div className="animate-spin-slow absolute inset-0 rounded-full border border-dashed border-[#00E5A0]/25" />
+                      <div className="absolute inset-3 rounded-full border border-white/10 bg-[#07110e]/85 shadow-[0_0_55px_-12px_rgba(0,229,160,0.35)] backdrop-blur-md" />
+                      <img
+                        src="/assets/images/logo-mark-256.png"
+                        alt={t("hero_title").replace(".", "")}
+                        className="relative z-10 h-24 w-24 object-contain drop-shadow-[0_0_24px_rgba(0,229,160,0.45)] transition-transform duration-700 ease-out hover:scale-110"
+                      />
+                    </div>
+                  </div>
+
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#040807] via-[#040807]/20 to-transparent" />
                   <div className="absolute inset-x-0 top-0 flex items-center justify-between p-4">
                     <span className="flex items-center gap-2 rounded-full border border-[#00E5A0]/30 bg-black/50 px-3 py-1.5 font-sans text-[10.5px] font-bold text-[#00E5A0] backdrop-blur-md">
                       <span className="relative flex h-1.5 w-1.5">
