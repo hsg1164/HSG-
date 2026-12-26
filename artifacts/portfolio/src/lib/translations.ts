@@ -18,7 +18,9 @@ export const translations = {
     hero_desc_line1: "أطور حلولاً رقمية متكاملة باستخدام أحدث التقنيات مثل React وNext.js وTypeScript وPython.",
     hero_desc_line2: "أركز على الأداء، الأمان، التصميم الاحترافي، وسهولة الاستخدام لبناء منتجات يمكنها النمو مع عملك.",
     hero_btn_projects: "مشاهدة المشاريع",
-    hero_btn_cv: "تحميل الـ CV",
+    hero_btn_cv: "السيرة الذاتية",
+    hero_cv_ar: "السيرة الذاتية بالعربية",
+    hero_cv_en: "السيرة الذاتية بالإنجليزية",
 
     // About
     about_section_title: "نبذة عني",
@@ -270,6 +272,8 @@ export const translations = {
     hero_desc_line2: "Focusing on performance, security, premium design, and usability to build products that scale with your business.",
     hero_btn_projects: "View Projects",
     hero_btn_cv: "Download CV",
+    hero_cv_ar: "Arabic CV",
+    hero_cv_en: "English CV",
 
     // About
     about_section_title: "ABOUT ME",

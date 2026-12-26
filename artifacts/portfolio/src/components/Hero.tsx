@@ -1,6 +1,6 @@
 import { motion, useMotionValue, useSpring, type Variants } from "framer-motion";
 import { useRef } from "react";
-import { ArrowLeft, Download, Terminal } from "lucide-react";
+import { ArrowLeft, ChevronDown, Download, Terminal } from "lucide-react";
 import { SiNextdotjs, SiReact, SiTypescript } from "react-icons/si";
 import { useLanguage } from "../contexts/LanguageContext";
 import { EASE } from "./design/Primitives";
@@ -268,14 +268,34 @@ export default function Hero() {
                 style={{ transform: lang === "en" ? "rotate(180deg)" : undefined }}
               />
             </a>
-            <a
-              href="/assets/CV---Mohammed-Ziyad.pdf"
-              download="CV---Mohammed-Ziyad.pdf"
-              className="glass group inline-flex items-center justify-center gap-2.5 rounded-full px-8 py-3.5 text-sm font-bold text-white transition-all duration-300 hover:-translate-y-0.5 hover:border-[#00E5A0]/40 hover:bg-[#00E5A0]/[0.08] md:text-base"
-            >
-              <Download className="h-4.5 w-4.5 text-[#00E5A0] transition-transform duration-300 group-hover:translate-y-0.5" />
-              {t("hero_btn_cv")}
-            </a>
+            <details className="group w-full sm:w-auto sm:min-w-[15.5rem]">
+              <summary
+                aria-label={t("hero_btn_cv")}
+                className="glass inline-flex w-full cursor-pointer list-none items-center justify-center gap-2.5 rounded-full px-8 py-3.5 text-sm font-bold text-white transition-all duration-300 hover:-translate-y-0.5 hover:border-[#00E5A0]/40 hover:bg-[#00E5A0]/[0.08] [&::-webkit-details-marker]:hidden md:text-base"
+              >
+                <Download className="h-4.5 w-4.5 text-[#00E5A0]" />
+                {t("hero_btn_cv")}
+                <ChevronDown className="h-4 w-4 text-white/50 transition-transform group-open:rotate-180" />
+              </summary>
+              <div className="mt-2 grid gap-2">
+                <a
+                  href="/assets/CV---Mohammed-Ziyad-AR.pdf"
+                  download="Mohamed-Ziad-CV-AR.pdf"
+                  className="glass inline-flex items-center justify-between gap-3 rounded-2xl px-4 py-3 text-sm font-semibold text-white/85 transition-colors hover:border-[#00E5A0]/40 hover:text-white"
+                >
+                  <span>{t("hero_cv_ar")}</span>
+                  <span className="rounded-full bg-[#00E5A0]/10 px-2 py-0.5 text-[10px] font-bold text-[#00E5A0]">PDF</span>
+                </a>
+                <a
+                  href="/assets/CV---Mohammed-Ziyad.pdf"
+                  download="Mohamed-Ziad-CV-EN.pdf"
+                  className="glass inline-flex items-center justify-between gap-3 rounded-2xl px-4 py-3 text-sm font-semibold text-white/85 transition-colors hover:border-[#00E5A0]/40 hover:text-white"
+                >
+                  <span>{t("hero_cv_en")}</span>
+                  <span className="rounded-full bg-[#00E5A0]/10 px-2 py-0.5 text-[10px] font-bold text-[#00E5A0]">PDF</span>
+                </a>
+              </div>
+            </details>
           </motion.div>
 
           <motion.div
